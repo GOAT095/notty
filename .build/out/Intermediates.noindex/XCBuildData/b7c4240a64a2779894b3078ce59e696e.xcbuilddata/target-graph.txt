@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'Notty-product' in project 'Notty'
+Target 'Notty-product' in project 'Notty' (no dependencies)

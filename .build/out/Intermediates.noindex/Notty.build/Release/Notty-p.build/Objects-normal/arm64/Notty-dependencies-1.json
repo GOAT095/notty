@@ -1,0 +1,853 @@
+[
+  {
+    "isFramework" : true,
+    "moduleName" : "AVFAudio",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/AVFAudio-2PMZOO7239X0K.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "AVFoundation",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/AVFoundation-372X273U8HX35.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Accelerate",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Accelerate-3M3SGE1BY3BFX.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Accessibility",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Accessibility-1FCFCKVVVT47I.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "AppKit",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/AppKit-14KCU3GLELMPF.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "AudioToolbox",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/AudioToolbox-22O7CP0RCJEKJ.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "ColorSync",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/ColorSync-26KZFI935OAEN.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Combine",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Combine-2TEO0QBLK7IKD.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Compression",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Compression-1UNAFDQ4K5N6W.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreAudio",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudio-2KR8ZITBYA6YZ.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreData",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreData-2D91Q0K7HJBBV.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreFoundation",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-1NZBNQ8KFUH7Z.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreGraphics",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreGraphics-D7FSDEYY0YS9.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreImage",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreImage-XKDQLARZK8WL.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreMIDI",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMIDI-6NGTMDYEE8X6.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreML",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreML-3SOOSMF50S6JV.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreMedia",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMedia-2PWJ03BG5RJLD.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreText",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreText-2M04KXSZIKZNB.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreTransferable",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreTransferable-2Q3GBH08O6W0Q.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreVideo",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreVideo-CDM1SPWECPAF.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Darwin",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-DWTD1IUUD9O2.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "DataDetection",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/DataDetection-9AAZ68Z6HMEC.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "DeveloperToolsSupport",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/DeveloperToolsSupport-1XH1JRI8Z2QMY.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Dispatch",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-2ZEW1WFEMMNN1.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Foundation",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-1FM8UA8HY3BN6.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "IOKit",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-13QKDAAUOW2O4.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "ImageIO",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/ImageIO-15XSRX77QGD9Z.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "MediaToolbox",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/MediaToolbox-ZYPFQF9XY056.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Metal",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Metal-Q3C3VT8EC9UK.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "OSLog",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/OSLog-1CLW3FKX8OVKN.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "ObjectiveC",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-2KJTEMWX418YR.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Observation",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Observation-1TM9ITIL25JFJ.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "PDFKit",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/PDFKit-G4N16VMXXZ1D.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "QuartzCore",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/QuartzCore-2W7J8Q5K6NI9.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "QuickLookUI",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/QuickLookUI-LDZ4R49WDLE0.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Spatial",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Spatial-3TKGP64VJDXZN.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Swift",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Swift-2QANBRPK8T8FU.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "SwiftUI",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUI-2Q338F3OSXMJC.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "SwiftUICore",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUICore-WD3XQ3160Q6B.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Symbols",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Symbols-1DWNLHKDP06CH.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Synchronization",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Synchronization-P6XZ1SVFRYAJ.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "System",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/System-32W4ZKMG1GDTD.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "UniformTypeIdentifiers",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/UniformTypeIdentifiers-305BIG3NZUT4A.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "VideoToolbox",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/VideoToolbox-3DCZI5LFF9E99.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Vision",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Vision-CXUAMN4M15UB.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "XPC",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-24AI7IYN8VE7K.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_Builtin_float",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_float-QAWRTJ1V0BFC.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_Concurrency",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_Concurrency-1BDVLCQPSVIU7.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation1",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-2BW1Y0IP4EPFX.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation2",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-1HN5G542GA03B.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation3",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-1IG81XWXYQFMB.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_StringProcessing",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_StringProcessing-1NVF848QF1CEW.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "os",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/os-FZFSADPBPHB1.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "simd",
+    "modulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/simd-1CL2WU5DBADER.swiftmodule"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/AVFAudio.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/AVFAudio-8JWIJF7H8Z3SMQIMUYL86SK6M.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "AVFAudio"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/AVFoundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/AVFoundation-F5AJ0TU84GNSQ3HFRQ79JRTD0.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "AVFoundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Accelerate.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Accelerate-1P6ZZ847LJCH7WJ4K8QXCX0CJ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Accelerate"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Accessibility.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Accessibility-1Z50SMXAGCP6OL4UR8BMMRLZ0.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Accessibility"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/AppKit.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/AppKit-1D1BO2UO2MHUXQZ1B9SYMNVK4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "AppKit"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/ApplicationServices.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/ApplicationServices-DWS9IVRMVEW1OCWRC2OLH0NWH.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ApplicationServices"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/AudioToolbox.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/AudioToolbox-302R7ST0BNOWQROD6MD8XDZ1O.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "AudioToolbox"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CFNetwork.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CFNetwork-2ENY26OYELTFQPJQB36JJKB1Z.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CFNetwork"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/cups.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CUPS-2CBNL2BW23BQ2LK1LD8HJ3PFS.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CUPS"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Carbon.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Carbon-8O51N27VKXKBL57E2XJA14P1Q.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Carbon"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Cocoa.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Cocoa-2VCTX9XREFSWDEJ29X0TMPWDQ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Cocoa"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/ColorSync.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/ColorSync-4K6N5D5CU1IR2Q4JLKIO0XYUM.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ColorSync"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/compression.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Compression-7CIDBG8DQFYDDMGBU49AZ7J2Q.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Compression"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreAudio.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudio-49I3GQXWRU56BNOJ8HPKYIVJA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreAudio"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreAudioTypes.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudioTypes-67EAMSR7P56PP27YTTTFY0Q7J.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreAudioTypes"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreData.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreData-4Y0P0KG3XQ92A9GLMAS76ZRGZ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreData"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreFoundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-AJ0UNLMX8IGXQX4RGHSDFV9SA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreFoundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreGraphics.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreGraphics-5UOTRJ56FLP76Y0UD43WIY1DK.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreGraphics"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreImage.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreImage-3EZ4MH39NVXCOY7RFNXFJS56R.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreImage"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreMIDI.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMIDI-DV6AKAIXIMM2S848YCMK6YROW.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreMIDI"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreML.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreML-72SIF4ASCF1XFB6W92KRN86UP.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreML"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreMedia.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMedia-28E9HNHTR8RQK2PJYE6D7LCXS.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreMedia"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreServices.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreServices-8VRYPII33KYLGKWUPEGRK0IFG.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreServices"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreText.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreText-2L9D1492CX91P1VF2S81279SU.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreText"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreTransferable.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreTransferable-RJY3TFZJQ12Q5LDQSQBMWPY4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreTransferable"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreVideo.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/CoreVideo-DP7XTMOCIY2VT3LQEEBQFJNYB.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreVideo"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/Darwin.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-45OC3GBCA0YHT7Y1CC7RT8EQH.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Darwin"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/DataDetection.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/DataDetection-3P5D40W5GPWS7CBZGY664YKOB.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "DataDetection"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/DeveloperToolsSupport.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/DeveloperToolsSupport-3ZBCM4S7JX4L0L2JP8H3HR1W.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "DeveloperToolsSupport"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/DiskArbitration.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/DiskArbitration-28TXHSDJ9S0JMY01G3LRBHA0R.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "DiskArbitration"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/dispatch.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-6SN8C7YQMM7SJD38N7HPENS3E.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Dispatch"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Foundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-67VETSOYVW8DMFXAIFRDI4RE.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Foundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/IOKit.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-1PDARCUYS1U83ZI3CP0HUJ5WW.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "IOKit"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/IOSurface.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/IOSurface-32MLUOWAB56ZJSLSUON8FY7XO.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "IOSurface"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/ImageIO.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/ImageIO-BQFBIW5RCFFYM8EYJRWK8SYIL.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ImageIO"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinBasic.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/MachO-282QY71CVGGVV5TUTHMW2OTTE.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "MachO"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/MediaToolbox.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/MediaToolbox-2534NXXNUXJUHC1SQ2SRAOYCG.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "MediaToolbox"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Metal.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Metal-X71Z5S0WNF5KEDP74JOZJ46K.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Metal"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/OSLog.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/OSLog-8L6CJXFRJ25688RFU9QSKIXMU.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "OSLog"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/ObjectiveC.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-EXNUYAKXF0UC2LXF0EW0U2I3N.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ObjectiveC"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/OpenGL.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/OpenGL-4NQSI0NHDYKJ9ZGXLW48JUR0D.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "OpenGL"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/PDFKit.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/PDFKit-6IBWQ2QJFNHLC343TIK3Z3KT0.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "PDFKit"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/QuartzCore.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/QuartzCore-AFLIPF3PVGCAZXQA0YYBYOXLI.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "QuartzCore"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/QuickLook.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/QuickLook-7JMDMXVL7Y6XUKWJWVQK64J9J.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "QuickLook"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/QuickLookUI.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/QuickLookUI-82P49MX81HU7AS19O7SS160RH.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "QuickLookUI"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Security.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Security-E8GU1UMC730W00QSBHOCIWAA7.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Security"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/ServiceManagement.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/ServiceManagement-AUUS620ZNGXAII62TIQPPWNU7.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ServiceManagement"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/Spatial\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Spatial-83YN4P3OAMG5KKX463Y97A6D8.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Spatial"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/lib\/swift\/shims\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftShims-9KBVY6SB2203FT7SQ4GLVKXBQ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "SwiftShims"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/SwiftUI.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUI-62NNQRZ7OOSWS4TTWW9ZRQ65R.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "SwiftUI"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/SwiftUICore.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUICore-CRO1INU8HMHSIQRVHDB0OAIUL.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "SwiftUICore"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Symbols.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Symbols-7P36IX4LJFVQ7X9L1VZ249WEB.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Symbols"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/UniformTypeIdentifiers.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/UniformTypeIdentifiers-KOW9EU094YRJX01KWLYYU09W.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "UniformTypeIdentifiers"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/UserNotifications.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/UserNotifications-EUI0K8ZVYR2N448JV90RKUX40.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "UserNotifications"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/VideoToolbox.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/VideoToolbox-LPX3VEUZ7BMGBBHKZY7F2LJO.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "VideoToolbox"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Vision.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/Vision-AWQO28ZENX3X0M15JZ7XPPNZS.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Vision"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/xpc.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-B7TMCOAEU58NDWTOBL2UJDUBP.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "XPC"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation1.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_AvailabilityInternal-EGKCF2GJDDPBT6S7IY861OKEF.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_AvailabilityInternal"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_float-9C8ZZW3ISOFB86OBTZP10HLK5.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_float"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_intrinsics-1BIPXM4SIO3507JZ9I5MW8O5C.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_intrinsics"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_inttypes-998XFVR5VY84544LSG8UFMER4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_inttypes"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_limits-BAC4FKLCPX1FE4SONBR4RLWS2.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_limits"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdarg-BSLGXDTPJ16I9F9DFK116OG6F.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdarg"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdatomic-57STNHGVOR8HGIUNF4RV44YWW.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdatomic"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdbool-CRGECQMJNWLFPE2XRFGELRN6W.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdbool"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stddef-CCJBRIF4TOQP5W4KD5C4C68FC.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stddef"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdint-EMZ6WNI3VDWRIMCZYOHM5ZADL.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdint"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_tgmath-2TEN64MTWK3X9HDU7FYMUSOKU.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_tgmath"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation1.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-ABMUKNPFH1GAG2Y6GP8U1D3L3.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation1"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation2.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-YXYV0232B4GUNERVZFNFIJRS.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation2"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation3.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-7N7V8L3H11OEL9NJ58F7SQLXB.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation3"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/lib\/swift\/shims\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/_SwiftConcurrencyShims-DLOPRG6SORB2G3HZBBHHJ9ML5.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_SwiftConcurrencyShims"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/launch.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/launch-195HH1TPRC587Q17CSKGIYQRT.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "launch"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/libDER\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/libDER-B6IROR56Y227J5FMSXVCAZG3P.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "libDER"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/libkern.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/libkern-1HM3GCCOTJQF3WCEJT0C550DP.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "libkern"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/os-A1WN2VXQ6BB3WF7CUZ0R04RNA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/os_object-4PGYBQY7YMRB8AQTKO64THZSP.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os_object"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/os_workgroup-79JS4ON9HRIYW33RTWWWLTFEP.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os_workgroup"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/ptrauth-F1SBDVP1SUC0TGGOZ0MGD82JV.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ptrauth"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/ptrcheck-5HGSYTW0DE0PXV1P0QESN2D17.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ptrcheck"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/simd\/module.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/simd-7QF0Y9DPULRQA0SOOPRWHR6XU.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "simd"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/c_standard_library.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/string_h-E6I2P2ZHXCAR114WJ6Q55JSUJ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "string_h"
+  },
+  {
+    "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation2.modulemap",
+    "clangModulePath" : "\/Users\/mac\/Desktop\/notty\/.build\/out\/SDKExplicitPrecompiledModules\/sys_types-CP2VMO7CD6TR3GCDDQ5BWPMU1.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "sys_types"
+  }
+]

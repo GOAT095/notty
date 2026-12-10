@@ -1,0 +1,11 @@
+{
+  "/Users/mac/Desktop/notty/Sources/Notty/App/AppState.swift" : {
+    "abi-baseline-json" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/Notty.abi.json",
+    "const-values" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/Notty-primary.swiftconstvalues",
+    "dependencies" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/Notty-primary.d",
+    "diagnostics" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/Notty-primary.dia",
+    "swiftdoc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/Notty.swiftdoc",
+    "swiftmodule" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/Notty.swiftmodule",
+    "swiftsourceinfo" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/Notty.swiftsourceinfo"
+  }
+}

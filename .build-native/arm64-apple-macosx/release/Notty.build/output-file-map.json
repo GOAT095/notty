@@ -1,0 +1,122 @@
+{
+  "": {
+    "dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/Notty.d",
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/Notty.o",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/primary.swiftdeps"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/App/AppState.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/AppState.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/AppState~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/AppState.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/AppState.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/App/LocalBox.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/LocalBox.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/LocalBox~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/LocalBox.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/LocalBox.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/App/NottyApp.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NottyApp.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NottyApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NottyApp.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NottyApp.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/App/SettingsView.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/SettingsView.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/SettingsView~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/SettingsView.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/SettingsView.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Notch/LiquidGlassView.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/LiquidGlassView.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/LiquidGlassView~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/LiquidGlassView.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/LiquidGlassView.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Notch/NotchContainerView.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchContainerView.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchContainerView~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchContainerView.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchContainerView.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Notch/NotchShape.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchShape.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchShape~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchShape.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchShape.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Notch/NotchWindowController.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchWindowController.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchWindowController~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchWindowController.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchWindowController.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Services/ClipboardService.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ClipboardService.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ClipboardService~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ClipboardService.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ClipboardService.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Services/DevMonitorService.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/DevMonitorService.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/DevMonitorService~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/DevMonitorService.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/DevMonitorService.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Services/FileShelfService.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FileShelfService.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FileShelfService~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FileShelfService.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FileShelfService.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Services/FocusTimerService.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FocusTimerService.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FocusTimerService~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FocusTimerService.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FocusTimerService.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Services/MediaService.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/MediaService.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/MediaService~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/MediaService.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/MediaService.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Services/SystemMonitorService.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/SystemMonitorService.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/SystemMonitorService~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/SystemMonitorService.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/SystemMonitorService.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Services/TerminalService.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/TerminalService.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/TerminalService~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/TerminalService.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/TerminalService.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Services/WindowSnapService.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/WindowSnapService.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/WindowSnapService~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/WindowSnapService.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/WindowSnapService.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Views/ClipboardTabView.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ClipboardTabView.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ClipboardTabView~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ClipboardTabView.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ClipboardTabView.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Views/CommandPaletteView.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/CommandPaletteView.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/CommandPaletteView~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/CommandPaletteView.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/CommandPaletteView.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Views/FocusTabView.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FocusTabView.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FocusTabView~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FocusTabView.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FocusTabView.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Views/HomeTabView.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/HomeTabView.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/HomeTabView~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/HomeTabView.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/HomeTabView.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Views/ShelfTabView.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ShelfTabView.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ShelfTabView~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ShelfTabView.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ShelfTabView.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Views/TerminalTabView.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/TerminalTabView.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/TerminalTabView~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/TerminalTabView.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/TerminalTabView.dia"  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Views/UtilitiesTabView.swift": {
+    "object": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/UtilitiesTabView.swift.o",
+    "swiftmodule": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/UtilitiesTabView~partial.swiftmodule",
+    "swift-dependencies": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/UtilitiesTabView.swiftdeps",
+    "diagnostics": "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/UtilitiesTabView.dia"  }
+}

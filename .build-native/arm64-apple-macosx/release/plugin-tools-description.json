@@ -1,0 +1,639 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.Notty-arm64-apple-macosx-release.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/sources",
+      "importPath" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/App/AppState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/App/LocalBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/App/NottyApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/App/SettingsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Notch/LiquidGlassView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Notch/NotchContainerView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Notch/NotchShape.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Notch/NotchWindowController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Services/ClipboardService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Services/DevMonitorService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Services/FileShelfService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Services/FocusTimerService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Services/MediaService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Services/SystemMonitorService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Services/TerminalService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Services/WindowSnapService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Views/ClipboardTabView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Views/CommandPaletteView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Views/FocusTabView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Views/HomeTabView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Views/ShelfTabView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Views/TerminalTabView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Views/UtilitiesTabView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "Notty",
+      "moduleOutputPath" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Modules/Notty.swiftmodule",
+      "objects" : [
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/AppState.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/LocalBox.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NottyApp.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/SettingsView.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/LiquidGlassView.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchContainerView.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchShape.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchWindowController.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ClipboardService.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/DevMonitorService.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FileShelfService.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FocusTimerService.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/MediaService.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/SystemMonitorService.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/TerminalService.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/WindowSnapService.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ClipboardTabView.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/CommandPaletteView.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FocusTabView.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/HomeTabView.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ShelfTabView.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/TerminalTabView.swift.o",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/UtilitiesTabView.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-whole-module-optimization",
+        "-num-threads",
+        "12",
+        "-serialize-diagnostics",
+        "-O",
+        "-j12",
+        "-DSWIFT_PACKAGE",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "Notty_main",
+        "-swift-version",
+        "5",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "notty"
+      ],
+      "outputFileMapPath" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/AppState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/LocalBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NottyApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/SettingsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/LiquidGlassView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchContainerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchShape.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchWindowController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ClipboardService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/DevMonitorService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FileShelfService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FocusTimerService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/MediaService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/SystemMonitorService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/TerminalService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/WindowSnapService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ClipboardTabView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/CommandPaletteView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FocusTabView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/HomeTabView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ShelfTabView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/TerminalTabView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/UtilitiesTabView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Modules/Notty.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/mac/Desktop/notty/Sources/Notty/App/AppState.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/App/LocalBox.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/App/NottyApp.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/App/SettingsView.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Notch/LiquidGlassView.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Notch/NotchContainerView.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Notch/NotchShape.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Notch/NotchWindowController.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Services/ClipboardService.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Services/DevMonitorService.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Services/FileShelfService.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Services/FocusTimerService.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Services/MediaService.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Services/SystemMonitorService.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Services/TerminalService.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Services/WindowSnapService.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Views/ClipboardTabView.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Views/CommandPaletteView.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Views/FocusTabView.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Views/HomeTabView.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Views/ShelfTabView.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Views/TerminalTabView.swift",
+        "/Users/mac/Desktop/notty/Sources/Notty/Views/UtilitiesTabView.swift"
+      ],
+      "tempsPath" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build",
+      "wholeModuleOptimization" : true
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "Notty" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "Notty",
+      "-package-name",
+      "notty",
+      "-c",
+      "/Users/mac/Desktop/notty/Sources/Notty/App/AppState.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/App/LocalBox.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/App/NottyApp.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/App/SettingsView.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Notch/LiquidGlassView.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Notch/NotchContainerView.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Notch/NotchShape.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Notch/NotchWindowController.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Services/ClipboardService.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Services/DevMonitorService.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Services/FileShelfService.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Services/FocusTimerService.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Services/MediaService.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Services/SystemMonitorService.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Services/TerminalService.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Services/WindowSnapService.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Views/ClipboardTabView.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Views/CommandPaletteView.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Views/FocusTabView.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Views/HomeTabView.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Views/ShelfTabView.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Views/TerminalTabView.swift",
+      "/Users/mac/Desktop/notty/Sources/Notty/Views/UtilitiesTabView.swift",
+      "-I",
+      "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-whole-module-optimization",
+      "-num-threads",
+      "12",
+      "-serialize-diagnostics",
+      "-O",
+      "-j12",
+      "-DSWIFT_PACKAGE",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "Notty_main",
+      "-swift-version",
+      "5",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "notty",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "Notty" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : [
+      {
+
+      }
+    ]
+  },
+  "writeCommands" : {
+    "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/App/AppState.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/App/LocalBox.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/App/NottyApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/App/SettingsView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Notch/LiquidGlassView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Notch/NotchContainerView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Notch/NotchShape.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Notch/NotchWindowController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Services/ClipboardService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Services/DevMonitorService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Services/FileShelfService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Services/FocusTimerService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Services/MediaService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Services/SystemMonitorService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Services/TerminalService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Services/WindowSnapService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Views/ClipboardTabView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Views/CommandPaletteView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Views/FocusTabView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Views/HomeTabView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Views/ShelfTabView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Views/TerminalTabView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/Sources/Notty/Views/UtilitiesTabView.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/sources"
+    },
+    "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/AppState.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ClipboardService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ClipboardTabView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/CommandPaletteView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/DevMonitorService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FileShelfService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FocusTabView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/FocusTimerService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/HomeTabView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/LiquidGlassView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/LocalBox.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/MediaService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchContainerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchShape.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NotchWindowController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/NottyApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/SettingsView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/ShelfTabView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/SystemMonitorService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/TerminalService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/TerminalTabView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/UtilitiesTabView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.build/WindowSnapService.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/Notty.product/Objects.LinkFileList"
+    },
+    "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/mac/Desktop/notty/.build-native/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "" : {
+    "const-values" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/Notty-primary.swiftconstvalues",
+    "dependencies" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/Notty-primary.d",
+    "diagnostics" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/Notty-primary.dia",
+    "emit-module-dependencies" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/Notty-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/Notty-primary-emit-module.dia",
+    "pch" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/Notty-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/Notty-primary.swiftdeps"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/App/AppState.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/AppState.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/AppState.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/AppState.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/App/NottyApp.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/NottyApp.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/NottyApp.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/NottyApp.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/App/SettingsView.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/SettingsView.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Notch/NotchContainerView.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/NotchContainerView.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/NotchContainerView.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/NotchContainerView.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Notch/NotchShape.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/NotchShape.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/NotchShape.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/NotchShape.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Notch/NotchWindowController.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/NotchWindowController.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/NotchWindowController.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/NotchWindowController.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Services/ClipboardService.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/ClipboardService.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/ClipboardService.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/ClipboardService.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Services/DevMonitorService.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/DevMonitorService.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/DevMonitorService.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/DevMonitorService.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Services/FileShelfService.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/FileShelfService.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/FileShelfService.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/FileShelfService.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Services/FocusTimerService.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/FocusTimerService.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/FocusTimerService.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/FocusTimerService.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Services/MediaService.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/MediaService.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/MediaService.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/MediaService.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Services/SystemMonitorService.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/SystemMonitorService.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/SystemMonitorService.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/SystemMonitorService.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Services/TerminalService.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/TerminalService.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/TerminalService.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/TerminalService.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Services/WindowSnapService.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/WindowSnapService.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/WindowSnapService.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/WindowSnapService.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Views/ClipboardTabView.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/ClipboardTabView.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/ClipboardTabView.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/ClipboardTabView.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Views/CommandPaletteView.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/CommandPaletteView.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/CommandPaletteView.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/CommandPaletteView.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Views/FocusTabView.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/FocusTabView.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/FocusTabView.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/FocusTabView.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Views/HomeTabView.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/HomeTabView.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/HomeTabView.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/HomeTabView.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Views/ShelfTabView.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/ShelfTabView.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/ShelfTabView.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/ShelfTabView.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Views/TerminalTabView.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/TerminalTabView.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/TerminalTabView.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/TerminalTabView.o"
+  },
+  "/Users/mac/Desktop/notty/Sources/Notty/Views/UtilitiesTabView.swift" : {
+    "index-unit-output-path" : "/Notty.build/Release/Notty-p.build/Objects-normal/arm64/UtilitiesTabView.o",
+    "llvm-bc" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/UtilitiesTabView.bc",
+    "object" : "/Users/mac/Desktop/notty/.build/out/Intermediates.noindex/Notty.build/Release/Notty-p.build/Objects-normal/arm64/UtilitiesTabView.o"
+  }
+}
