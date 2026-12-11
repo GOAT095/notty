@@ -7,7 +7,6 @@ enum NotchTab: String, CaseIterable, Identifiable {
     case shelf = "Shelf"
     case clipboard = "Clipboard"
     case focus = "Focus"
-    case terminal = "Terminal"
     case utilities = "Tools"
 
     var id: String { rawValue }
@@ -18,7 +17,6 @@ enum NotchTab: String, CaseIterable, Identifiable {
         case .shelf: return "tray.and.arrow.down.fill"
         case .clipboard: return "doc.on.clipboard.fill"
         case .focus: return "timer"
-        case .terminal: return "terminal.fill"
         case .utilities: return "square.grid.2x2.fill"
         }
     }

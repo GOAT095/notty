@@ -42,8 +42,8 @@ struct NotchContainerView: View {
 
     private var islandShape: NotchShape {
         NotchShape(
-            topCornerRadius: state.isExpanded ? 16 : 10,
-            bottomCornerRadius: state.isExpanded ? 24 : 14,
+            topCornerRadius: state.isExpanded ? 20 : 12,
+            bottomCornerRadius: state.isExpanded ? 26 : 15,
             isFloating: isFloating
         )
     }
@@ -70,8 +70,8 @@ struct NotchContainerView: View {
                     .stroke(
                         LinearGradient(
                             colors: [
-                                .white.opacity(state.isExpanded ? 0.22 : (isFloating ? 0.14 : 0.0)),
-                                .white.opacity(state.isExpanded ? 0.06 : 0.0)
+                                .white.opacity(state.isExpanded ? 0.12 : (isFloating ? 0.12 : 0.0)),
+                                .white.opacity(state.isExpanded ? 0.04 : 0.0)
                             ],
                             startPoint: .topLeading,
                             endPoint: .bottomTrailing
@@ -220,10 +220,10 @@ struct NotchContainerView: View {
                                 .font(.system(size: 11, weight: state.activeTab == tab && !state.isCommandPaletteOpen ? .semibold : .medium))
                         }
                         .foregroundStyle(state.activeTab == tab && !state.isCommandPaletteOpen ? .black : .white.opacity(0.75))
-                        .padding(.horizontal, 9)
-                        .padding(.vertical, 5)
+                        .padding(.horizontal, 11)
+                        .padding(.vertical, 5.5)
                         .background(
-                            (state.activeTab == tab && !state.isCommandPaletteOpen ? Color.white : Color.white.opacity(0.07)),
+                            (state.activeTab == tab && !state.isCommandPaletteOpen ? Color.white : Color.white.opacity(0.08)),
                             in: Capsule()
                         )
                     }
@@ -281,7 +281,7 @@ struct NotchContainerView: View {
                 .buttonStyle(.plain)
             }
             .padding(.top, isFloating ? 12 : max(notchHeight - 2, 16))
-            .padding(.horizontal, 18)
+            .padding(.horizontal, 26)
 
             // Main Content Area
             Group {
@@ -297,8 +297,6 @@ struct NotchContainerView: View {
                         ClipboardTabView(clipboard: state.clipboard, state: state)
                     case .focus:
                         FocusTabView(focus: focus, system: system)
-                    case .terminal:
-                        TerminalTabView(terminal: state.terminal, state: state)
                     case .utilities:
                         UtilitiesTabView(
                             state: state,
@@ -309,7 +307,7 @@ struct NotchContainerView: View {
                     }
                 }
             }
-            .padding(.horizontal, 18)
+            .padding(.horizontal, 26)
             .padding(.bottom, 16)
             .frame(maxWidth: .infinity, maxHeight: .infinity)
         }

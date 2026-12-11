@@ -1,8 +1,7 @@
 import SwiftUI
 import AppKit
 
-/// Native macOS Liquid Glass backdrop using NSVisualEffectView (.hudWindow)
-/// layered with a deep obsidian tint and specular rim highlight.
+/// Native macOS dark glass backdrop using NSVisualEffectView (.hudWindow)
 struct LiquidGlassBackdrop: NSViewRepresentable {
     var material: NSVisualEffectView.Material = .hudWindow
     var blendingMode: NSVisualEffectView.BlendingMode = .behindWindow
@@ -26,17 +25,18 @@ struct LiquidGlassBackdrop: NSViewRepresentable {
 struct GlassCardModifier: ViewModifier {
     var cornerRadius: CGFloat = 16
     var tint: Color = .white
-    var tintOpacity: Double = 0.06
+    var tintOpacity: Double = 0.04
 
     func body(content: Content) -> some View {
         content
             .background(
                 ZStack {
                     RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
-                        .fill(.ultraThinMaterial)
-                        .environment(\.colorScheme, .dark)
-                    RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
-                        .fill(tint.opacity(tintOpacity))
+                        .fill(Color(red: 0.065, green: 0.065, blue: 0.075))
+                    if tintOpacity > 0 {
+                        RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
+                            .fill(tint.opacity(tintOpacity))
+                    }
                 }
             )
             .overlay(
@@ -44,9 +44,9 @@ struct GlassCardModifier: ViewModifier {
                     .strokeBorder(
                         LinearGradient(
                             colors: [
-                                .white.opacity(0.28),
-                                .white.opacity(0.08),
-                                .white.opacity(0.03)
+                                .white.opacity(0.13),
+                                .white.opacity(0.05),
+                                .white.opacity(0.02)
                             ],
                             startPoint: .topLeading,
                             endPoint: .bottomTrailing
@@ -58,7 +58,7 @@ struct GlassCardModifier: ViewModifier {
 }
 
 extension View {
-    func liquidGlassCard(cornerRadius: CGFloat = 16, tint: Color = .white, opacity: Double = 0.06) -> some View {
+    func liquidGlassCard(cornerRadius: CGFloat = 16, tint: Color = .white, opacity: Double = 0.04) -> some View {
         modifier(GlassCardModifier(cornerRadius: cornerRadius, tint: tint, tintOpacity: opacity))
     }
 }

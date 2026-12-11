@@ -1,7 +1,8 @@
 import SwiftUI
 
 /// Draws the signature macOS Dynamic Island / Notch shape:
-/// - When attached to the top bezel: concave "ears" flaring out at the top edge and smooth continuous bottom corners.
+/// - When attached to the top bezel: smooth cubic-Bezier concave "ears" flaring out at the top edge
+///   and continuous rounded bottom corners.
 /// - When floating: a smooth continuous-corner capsule/rounded rectangle.
 struct NotchShape: Shape {
     var topCornerRadius: CGFloat
@@ -22,43 +23,47 @@ struct NotchShape: Shape {
         }
 
         var path = Path()
-        let topR = min(topCornerRadius, rect.height / 2, rect.width / 4)
-        let botR = min(bottomCornerRadius, rect.height / 2, rect.width / 2)
+        let topR = min(topCornerRadius, rect.height * 0.45, rect.width * 0.22)
+        let botR = min(bottomCornerRadius, rect.height * 0.5, (rect.width - topR * 2) * 0.5)
 
-        // Start at top-left outer ear
+        // Top-left outer flare
         path.move(to: CGPoint(x: rect.minX, y: rect.minY))
 
-        // Concave top-left ear curving down into the left vertical edge
-        path.addQuadCurve(
+        // Smooth cubic concave top-left ear
+        path.addCurve(
             to: CGPoint(x: rect.minX + topR, y: rect.minY + topR),
-            control: CGPoint(x: rect.minX + topR, y: rect.minY)
+            control1: CGPoint(x: rect.minX + topR * 0.62, y: rect.minY),
+            control2: CGPoint(x: rect.minX + topR, y: rect.minY + topR * 0.38)
         )
 
-        // Left edge down to bottom-left corner
+        // Left vertical edge
         path.addLine(to: CGPoint(x: rect.minX + topR, y: rect.maxY - botR))
 
-        // Bottom-left corner
-        path.addQuadCurve(
+        // Continuous bottom-left corner
+        path.addCurve(
             to: CGPoint(x: rect.minX + topR + botR, y: rect.maxY),
-            control: CGPoint(x: rect.minX + topR, y: rect.maxY)
+            control1: CGPoint(x: rect.minX + topR, y: rect.maxY - botR * 0.42),
+            control2: CGPoint(x: rect.minX + topR + botR * 0.42, y: rect.maxY)
         )
 
-        // Bottom edge
+        // Bottom horizontal edge
         path.addLine(to: CGPoint(x: rect.maxX - topR - botR, y: rect.maxY))
 
-        // Bottom-right corner
-        path.addQuadCurve(
+        // Continuous bottom-right corner
+        path.addCurve(
             to: CGPoint(x: rect.maxX - topR, y: rect.maxY - botR),
-            control: CGPoint(x: rect.maxX - topR, y: rect.maxY)
+            control1: CGPoint(x: rect.maxX - topR - botR * 0.42, y: rect.maxY),
+            control2: CGPoint(x: rect.maxX - topR, y: rect.maxY - botR * 0.42)
         )
 
-        // Right edge up to top-right ear
+        // Right vertical edge
         path.addLine(to: CGPoint(x: rect.maxX - topR, y: rect.minY + topR))
 
-        // Concave top-right ear flaring to top-right corner
-        path.addQuadCurve(
+        // Smooth cubic concave top-right ear
+        path.addCurve(
             to: CGPoint(x: rect.maxX, y: rect.minY),
-            control: CGPoint(x: rect.maxX - topR, y: rect.minY)
+            control1: CGPoint(x: rect.maxX - topR, y: rect.minY + topR * 0.38),
+            control2: CGPoint(x: rect.maxX - topR * 0.62, y: rect.minY)
         )
 
         path.closeSubpath()

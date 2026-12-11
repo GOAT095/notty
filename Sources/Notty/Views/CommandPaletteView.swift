@@ -127,9 +127,6 @@ struct CommandPaletteView: View {
             PaletteAction(title: "Keyboard Cleaning Lock", subtitle: "Lock Keys", icon: "keyboard.badge.ellipsis", tint: .orange) {
                 state.isKeyboardLocked = true
             },
-            PaletteAction(title: "Open Notch Terminal", subtitle: "zsh", icon: "terminal.fill", tint: .green) {
-                state.activeTab = .terminal
-            },
             PaletteAction(title: "Open Clipboard History", subtitle: "OCR Search", icon: "doc.on.clipboard.fill", tint: .purple) {
                 state.activeTab = .clipboard
             }
