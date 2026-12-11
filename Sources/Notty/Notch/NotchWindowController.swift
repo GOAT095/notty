@@ -226,14 +226,39 @@ final class NotchWindowController: NSObject {
         let geom = detectScreenGeometry()
         let screen = geom.screen
 
-        let hitWidth: CGFloat = state.isExpanded ? (expandedSize.width + 24) : max(notchWidth + 100, 290)
-        let hitHeight: CGFloat = state.isExpanded ? (expandedSize.height + 24) : max(notchHeight + 22, 54)
-        let hitRect = NSRect(
-            x: screen.frame.midX - hitWidth / 2,
-            y: screen.frame.maxY - hitHeight,
-            width: hitWidth,
-            height: hitHeight
-        )
+        let hitRect: NSRect
+        if state.isExpanded {
+            let hitWidth = expandedSize.width + 16
+            let hitHeight = expandedSize.height + (isFloating ? 16 : 8)
+            hitRect = NSRect(
+                x: screen.frame.midX - hitWidth / 2,
+                y: screen.frame.maxY - hitHeight,
+                width: hitWidth,
+                height: hitHeight
+            )
+        } else if isDragging {
+            let hitWidth = max((isFloating ? 196 : notchWidth) + 24, 210)
+            let hitHeight = (isFloating ? 42 : notchHeight + 8)
+            hitRect = NSRect(
+                x: screen.frame.midX - hitWidth / 2,
+                y: screen.frame.maxY - hitHeight,
+                width: hitWidth,
+                height: hitHeight
+            )
+        } else {
+            // Strictly inside the notch/pill bounds so hovering near the outside never triggers it
+            let baseW = isFloating ? 196 : notchWidth
+            let baseH = isFloating ? 32 : notchHeight
+            let hitWidth = max(baseW - 14, 110)
+            let hitHeight = max(baseH - 4, 22)
+            let hitTop = isFloating ? (screen.frame.maxY - 8) : screen.frame.maxY
+            hitRect = NSRect(
+                x: screen.frame.midX - hitWidth / 2,
+                y: hitTop - hitHeight,
+                width: hitWidth,
+                height: hitHeight
+            )
+        }
 
         let inside = hitRect.contains(loc)
 
